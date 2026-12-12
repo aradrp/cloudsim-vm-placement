@@ -1,0 +1,26 @@
+Run started 2026-11-24 23:23:44 +03:30
+Student ID 1402012268158 | seed 8158 | 18 hosts | 54 VMs | 378 cloudlets
+Scenario        Policy      Seed     VMs   Cloudlets  Active    Span(s)     Resp(s)         Wh
+baseline-time   First-Fit      0   4/4       8/8           2      8.100       8.100      0.671
+baseline-space  First-Fit      0   4/4       8/8           2      8.100       6.100      0.671
+personal        First-Fit   8158  54/54    378/378         9    130.170      54.798     39.554
+personal        Best-Fit    8158  54/54    378/378         9    130.170      54.798     39.554
+personal        Worst-Fit   8158  54/54    378/378        18    130.170      54.798     73.517
+personal        First-Fit   8159  54/54    378/378         9    141.365      54.734     41.376
+personal        Best-Fit    8159  54/54    378/378         9    141.365      54.734     41.376
+personal        Worst-Fit   8159  54/54    378/378        18    141.365      54.734     78.436
+personal        First-Fit   8160  54/54    378/378         9    141.932      57.143     42.047
+personal        Best-Fit    8160  54/54    378/378         9    141.932      57.143     42.047
+personal        Worst-Fit   8160  54/54    378/378        18    141.932      57.143     79.222
+personal        First-Fit   8161  54/54    378/378         9    134.970      54.412     40.231
+personal        Best-Fit    8161  54/54    378/378         9    134.970      54.412     40.231
+personal        Worst-Fit   8161  54/54    378/378        18    134.970      54.412     75.567
+personal        First-Fit   8162  54/54    378/378         9    137.280      55.959     41.254
+personal        Best-Fit    8162  54/54    378/378         9    137.280      55.959     41.254
+personal        Worst-Fit   8162  54/54    378/378        18    137.280      55.959     77.150
+double-vms      First-Fit   8158 108/108   378/378        14     85.423      32.086     43.449
+double-vms      Best-Fit    8158 108/108   378/378        14     85.423      32.086     43.449
+double-vms      Worst-Fit   8158 108/108   378/378        18     85.423      32.086     53.488
+Completed 20 measured runs plus the original starter.
+Logs and CSV files: results/
+Run finished 2026-11-24 23:23:46 +03:30

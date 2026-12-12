@@ -1,0 +1,10 @@
+/target/
+/.idea/
+*.iml
+/.vscode/
+/results-rerun/
+.env
+.env.*
+Thumbs.db
+Desktop.ini
+.DS_Store

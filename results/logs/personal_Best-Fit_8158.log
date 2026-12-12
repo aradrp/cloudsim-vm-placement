@@ -1,0 +1,1323 @@
+Scenario personal | seed 8158 | 18 hosts | 54 VMs | 378 cloudlets | SpaceShared
+Initialising...
+Starting CloudSim version 3.0
+Datacenter_0 is starting...
+Broker is starting...
+Entities started.
+0.0: Broker: Cloud Resource List received with 1 resource(s)
+0.0: Broker: Trying to Create VM #0 in Datacenter_0
+0.0: Broker: Trying to Create VM #1 in Datacenter_0
+0.0: Broker: Trying to Create VM #2 in Datacenter_0
+0.0: Broker: Trying to Create VM #3 in Datacenter_0
+0.0: Broker: Trying to Create VM #4 in Datacenter_0
+0.0: Broker: Trying to Create VM #5 in Datacenter_0
+0.0: Broker: Trying to Create VM #6 in Datacenter_0
+0.0: Broker: Trying to Create VM #7 in Datacenter_0
+0.0: Broker: Trying to Create VM #8 in Datacenter_0
+0.0: Broker: Trying to Create VM #9 in Datacenter_0
+0.0: Broker: Trying to Create VM #10 in Datacenter_0
+0.0: Broker: Trying to Create VM #11 in Datacenter_0
+0.0: Broker: Trying to Create VM #12 in Datacenter_0
+0.0: Broker: Trying to Create VM #13 in Datacenter_0
+0.0: Broker: Trying to Create VM #14 in Datacenter_0
+0.0: Broker: Trying to Create VM #15 in Datacenter_0
+0.0: Broker: Trying to Create VM #16 in Datacenter_0
+0.0: Broker: Trying to Create VM #17 in Datacenter_0
+0.0: Broker: Trying to Create VM #18 in Datacenter_0
+0.0: Broker: Trying to Create VM #19 in Datacenter_0
+0.0: Broker: Trying to Create VM #20 in Datacenter_0
+0.0: Broker: Trying to Create VM #21 in Datacenter_0
+0.0: Broker: Trying to Create VM #22 in Datacenter_0
+0.0: Broker: Trying to Create VM #23 in Datacenter_0
+0.0: Broker: Trying to Create VM #24 in Datacenter_0
+0.0: Broker: Trying to Create VM #25 in Datacenter_0
+0.0: Broker: Trying to Create VM #26 in Datacenter_0
+0.0: Broker: Trying to Create VM #27 in Datacenter_0
+0.0: Broker: Trying to Create VM #28 in Datacenter_0
+0.0: Broker: Trying to Create VM #29 in Datacenter_0
+0.0: Broker: Trying to Create VM #30 in Datacenter_0
+0.0: Broker: Trying to Create VM #31 in Datacenter_0
+0.0: Broker: Trying to Create VM #32 in Datacenter_0
+0.0: Broker: Trying to Create VM #33 in Datacenter_0
+0.0: Broker: Trying to Create VM #34 in Datacenter_0
+0.0: Broker: Trying to Create VM #35 in Datacenter_0
+0.0: Broker: Trying to Create VM #36 in Datacenter_0
+0.0: Broker: Trying to Create VM #37 in Datacenter_0
+0.0: Broker: Trying to Create VM #38 in Datacenter_0
+0.0: Broker: Trying to Create VM #39 in Datacenter_0
+0.0: Broker: Trying to Create VM #40 in Datacenter_0
+0.0: Broker: Trying to Create VM #41 in Datacenter_0
+0.0: Broker: Trying to Create VM #42 in Datacenter_0
+0.0: Broker: Trying to Create VM #43 in Datacenter_0
+0.0: Broker: Trying to Create VM #44 in Datacenter_0
+0.0: Broker: Trying to Create VM #45 in Datacenter_0
+0.0: Broker: Trying to Create VM #46 in Datacenter_0
+0.0: Broker: Trying to Create VM #47 in Datacenter_0
+0.0: Broker: Trying to Create VM #48 in Datacenter_0
+0.0: Broker: Trying to Create VM #49 in Datacenter_0
+0.0: Broker: Trying to Create VM #50 in Datacenter_0
+0.0: Broker: Trying to Create VM #51 in Datacenter_0
+0.0: Broker: Trying to Create VM #52 in Datacenter_0
+0.0: Broker: Trying to Create VM #53 in Datacenter_0
+0.1: Broker: VM #0 has been created in Datacenter #2, Host #0
+0.1: Broker: VM #1 has been created in Datacenter #2, Host #0
+0.1: Broker: VM #2 has been created in Datacenter #2, Host #0
+0.1: Broker: VM #3 has been created in Datacenter #2, Host #0
+0.1: Broker: VM #4 has been created in Datacenter #2, Host #0
+0.1: Broker: VM #5 has been created in Datacenter #2, Host #0
+0.1: Broker: VM #6 has been created in Datacenter #2, Host #1
+0.1: Broker: VM #7 has been created in Datacenter #2, Host #1
+0.1: Broker: VM #8 has been created in Datacenter #2, Host #1
+0.1: Broker: VM #9 has been created in Datacenter #2, Host #1
+0.1: Broker: VM #10 has been created in Datacenter #2, Host #1
+0.1: Broker: VM #11 has been created in Datacenter #2, Host #1
+0.1: Broker: VM #12 has been created in Datacenter #2, Host #2
+0.1: Broker: VM #13 has been created in Datacenter #2, Host #2
+0.1: Broker: VM #14 has been created in Datacenter #2, Host #2
+0.1: Broker: VM #15 has been created in Datacenter #2, Host #2
+0.1: Broker: VM #16 has been created in Datacenter #2, Host #2
+0.1: Broker: VM #17 has been created in Datacenter #2, Host #2
+0.1: Broker: VM #18 has been created in Datacenter #2, Host #3
+0.1: Broker: VM #19 has been created in Datacenter #2, Host #3
+0.1: Broker: VM #20 has been created in Datacenter #2, Host #3
+0.1: Broker: VM #21 has been created in Datacenter #2, Host #3
+0.1: Broker: VM #22 has been created in Datacenter #2, Host #3
+0.1: Broker: VM #23 has been created in Datacenter #2, Host #3
+0.1: Broker: VM #24 has been created in Datacenter #2, Host #4
+0.1: Broker: VM #25 has been created in Datacenter #2, Host #4
+0.1: Broker: VM #26 has been created in Datacenter #2, Host #4
+0.1: Broker: VM #27 has been created in Datacenter #2, Host #4
+0.1: Broker: VM #28 has been created in Datacenter #2, Host #4
+0.1: Broker: VM #29 has been created in Datacenter #2, Host #4
+0.1: Broker: VM #30 has been created in Datacenter #2, Host #5
+0.1: Broker: VM #31 has been created in Datacenter #2, Host #5
+0.1: Broker: VM #32 has been created in Datacenter #2, Host #5
+0.1: Broker: VM #33 has been created in Datacenter #2, Host #5
+0.1: Broker: VM #34 has been created in Datacenter #2, Host #5
+0.1: Broker: VM #35 has been created in Datacenter #2, Host #5
+0.1: Broker: VM #36 has been created in Datacenter #2, Host #6
+0.1: Broker: VM #37 has been created in Datacenter #2, Host #6
+0.1: Broker: VM #38 has been created in Datacenter #2, Host #6
+0.1: Broker: VM #39 has been created in Datacenter #2, Host #6
+0.1: Broker: VM #40 has been created in Datacenter #2, Host #6
+0.1: Broker: VM #41 has been created in Datacenter #2, Host #6
+0.1: Broker: VM #42 has been created in Datacenter #2, Host #7
+0.1: Broker: VM #43 has been created in Datacenter #2, Host #7
+0.1: Broker: VM #44 has been created in Datacenter #2, Host #7
+0.1: Broker: VM #45 has been created in Datacenter #2, Host #7
+0.1: Broker: VM #46 has been created in Datacenter #2, Host #7
+0.1: Broker: VM #47 has been created in Datacenter #2, Host #7
+0.1: Broker: VM #48 has been created in Datacenter #2, Host #8
+0.1: Broker: VM #49 has been created in Datacenter #2, Host #8
+0.1: Broker: VM #50 has been created in Datacenter #2, Host #8
+0.1: Broker: VM #51 has been created in Datacenter #2, Host #8
+0.1: Broker: VM #52 has been created in Datacenter #2, Host #8
+0.1: Broker: VM #53 has been created in Datacenter #2, Host #8
+0.1: Broker: Sending cloudlet 0 to VM #0
+0.1: Broker: Sending cloudlet 1 to VM #1
+0.1: Broker: Sending cloudlet 2 to VM #2
+0.1: Broker: Sending cloudlet 3 to VM #3
+0.1: Broker: Sending cloudlet 4 to VM #4
+0.1: Broker: Sending cloudlet 5 to VM #5
+0.1: Broker: Sending cloudlet 6 to VM #6
+0.1: Broker: Sending cloudlet 7 to VM #7
+0.1: Broker: Sending cloudlet 8 to VM #8
+0.1: Broker: Sending cloudlet 9 to VM #9
+0.1: Broker: Sending cloudlet 10 to VM #10
+0.1: Broker: Sending cloudlet 11 to VM #11
+0.1: Broker: Sending cloudlet 12 to VM #12
+0.1: Broker: Sending cloudlet 13 to VM #13
+0.1: Broker: Sending cloudlet 14 to VM #14
+0.1: Broker: Sending cloudlet 15 to VM #15
+0.1: Broker: Sending cloudlet 16 to VM #16
+0.1: Broker: Sending cloudlet 17 to VM #17
+0.1: Broker: Sending cloudlet 18 to VM #18
+0.1: Broker: Sending cloudlet 19 to VM #19
+0.1: Broker: Sending cloudlet 20 to VM #20
+0.1: Broker: Sending cloudlet 21 to VM #21
+0.1: Broker: Sending cloudlet 22 to VM #22
+0.1: Broker: Sending cloudlet 23 to VM #23
+0.1: Broker: Sending cloudlet 24 to VM #24
+0.1: Broker: Sending cloudlet 25 to VM #25
+0.1: Broker: Sending cloudlet 26 to VM #26
+0.1: Broker: Sending cloudlet 27 to VM #27
+0.1: Broker: Sending cloudlet 28 to VM #28
+0.1: Broker: Sending cloudlet 29 to VM #29
+0.1: Broker: Sending cloudlet 30 to VM #30
+0.1: Broker: Sending cloudlet 31 to VM #31
+0.1: Broker: Sending cloudlet 32 to VM #32
+0.1: Broker: Sending cloudlet 33 to VM #33
+0.1: Broker: Sending cloudlet 34 to VM #34
+0.1: Broker: Sending cloudlet 35 to VM #35
+0.1: Broker: Sending cloudlet 36 to VM #36
+0.1: Broker: Sending cloudlet 37 to VM #37
+0.1: Broker: Sending cloudlet 38 to VM #38
+0.1: Broker: Sending cloudlet 39 to VM #39
+0.1: Broker: Sending cloudlet 40 to VM #40
+0.1: Broker: Sending cloudlet 41 to VM #41
+0.1: Broker: Sending cloudlet 42 to VM #42
+0.1: Broker: Sending cloudlet 43 to VM #43
+0.1: Broker: Sending cloudlet 44 to VM #44
+0.1: Broker: Sending cloudlet 45 to VM #45
+0.1: Broker: Sending cloudlet 46 to VM #46
+0.1: Broker: Sending cloudlet 47 to VM #47
+0.1: Broker: Sending cloudlet 48 to VM #48
+0.1: Broker: Sending cloudlet 49 to VM #49
+0.1: Broker: Sending cloudlet 50 to VM #50
+0.1: Broker: Sending cloudlet 51 to VM #51
+0.1: Broker: Sending cloudlet 52 to VM #52
+0.1: Broker: Sending cloudlet 53 to VM #53
+0.1: Broker: Sending cloudlet 54 to VM #0
+0.1: Broker: Sending cloudlet 55 to VM #1
+0.1: Broker: Sending cloudlet 56 to VM #2
+0.1: Broker: Sending cloudlet 57 to VM #3
+0.1: Broker: Sending cloudlet 58 to VM #4
+0.1: Broker: Sending cloudlet 59 to VM #5
+0.1: Broker: Sending cloudlet 60 to VM #6
+0.1: Broker: Sending cloudlet 61 to VM #7
+0.1: Broker: Sending cloudlet 62 to VM #8
+0.1: Broker: Sending cloudlet 63 to VM #9
+0.1: Broker: Sending cloudlet 64 to VM #10
+0.1: Broker: Sending cloudlet 65 to VM #11
+0.1: Broker: Sending cloudlet 66 to VM #12
+0.1: Broker: Sending cloudlet 67 to VM #13
+0.1: Broker: Sending cloudlet 68 to VM #14
+0.1: Broker: Sending cloudlet 69 to VM #15
+0.1: Broker: Sending cloudlet 70 to VM #16
+0.1: Broker: Sending cloudlet 71 to VM #17
+0.1: Broker: Sending cloudlet 72 to VM #18
+0.1: Broker: Sending cloudlet 73 to VM #19
+0.1: Broker: Sending cloudlet 74 to VM #20
+0.1: Broker: Sending cloudlet 75 to VM #21
+0.1: Broker: Sending cloudlet 76 to VM #22
+0.1: Broker: Sending cloudlet 77 to VM #23
+0.1: Broker: Sending cloudlet 78 to VM #24
+0.1: Broker: Sending cloudlet 79 to VM #25
+0.1: Broker: Sending cloudlet 80 to VM #26
+0.1: Broker: Sending cloudlet 81 to VM #27
+0.1: Broker: Sending cloudlet 82 to VM #28
+0.1: Broker: Sending cloudlet 83 to VM #29
+0.1: Broker: Sending cloudlet 84 to VM #30
+0.1: Broker: Sending cloudlet 85 to VM #31
+0.1: Broker: Sending cloudlet 86 to VM #32
+0.1: Broker: Sending cloudlet 87 to VM #33
+0.1: Broker: Sending cloudlet 88 to VM #34
+0.1: Broker: Sending cloudlet 89 to VM #35
+0.1: Broker: Sending cloudlet 90 to VM #36
+0.1: Broker: Sending cloudlet 91 to VM #37
+0.1: Broker: Sending cloudlet 92 to VM #38
+0.1: Broker: Sending cloudlet 93 to VM #39
+0.1: Broker: Sending cloudlet 94 to VM #40
+0.1: Broker: Sending cloudlet 95 to VM #41
+0.1: Broker: Sending cloudlet 96 to VM #42
+0.1: Broker: Sending cloudlet 97 to VM #43
+0.1: Broker: Sending cloudlet 98 to VM #44
+0.1: Broker: Sending cloudlet 99 to VM #45
+0.1: Broker: Sending cloudlet 100 to VM #46
+0.1: Broker: Sending cloudlet 101 to VM #47
+0.1: Broker: Sending cloudlet 102 to VM #48
+0.1: Broker: Sending cloudlet 103 to VM #49
+0.1: Broker: Sending cloudlet 104 to VM #50
+0.1: Broker: Sending cloudlet 105 to VM #51
+0.1: Broker: Sending cloudlet 106 to VM #52
+0.1: Broker: Sending cloudlet 107 to VM #53
+0.1: Broker: Sending cloudlet 108 to VM #0
+0.1: Broker: Sending cloudlet 109 to VM #1
+0.1: Broker: Sending cloudlet 110 to VM #2
+0.1: Broker: Sending cloudlet 111 to VM #3
+0.1: Broker: Sending cloudlet 112 to VM #4
+0.1: Broker: Sending cloudlet 113 to VM #5
+0.1: Broker: Sending cloudlet 114 to VM #6
+0.1: Broker: Sending cloudlet 115 to VM #7
+0.1: Broker: Sending cloudlet 116 to VM #8
+0.1: Broker: Sending cloudlet 117 to VM #9
+0.1: Broker: Sending cloudlet 118 to VM #10
+0.1: Broker: Sending cloudlet 119 to VM #11
+0.1: Broker: Sending cloudlet 120 to VM #12
+0.1: Broker: Sending cloudlet 121 to VM #13
+0.1: Broker: Sending cloudlet 122 to VM #14
+0.1: Broker: Sending cloudlet 123 to VM #15
+0.1: Broker: Sending cloudlet 124 to VM #16
+0.1: Broker: Sending cloudlet 125 to VM #17
+0.1: Broker: Sending cloudlet 126 to VM #18
+0.1: Broker: Sending cloudlet 127 to VM #19
+0.1: Broker: Sending cloudlet 128 to VM #20
+0.1: Broker: Sending cloudlet 129 to VM #21
+0.1: Broker: Sending cloudlet 130 to VM #22
+0.1: Broker: Sending cloudlet 131 to VM #23
+0.1: Broker: Sending cloudlet 132 to VM #24
+0.1: Broker: Sending cloudlet 133 to VM #25
+0.1: Broker: Sending cloudlet 134 to VM #26
+0.1: Broker: Sending cloudlet 135 to VM #27
+0.1: Broker: Sending cloudlet 136 to VM #28
+0.1: Broker: Sending cloudlet 137 to VM #29
+0.1: Broker: Sending cloudlet 138 to VM #30
+0.1: Broker: Sending cloudlet 139 to VM #31
+0.1: Broker: Sending cloudlet 140 to VM #32
+0.1: Broker: Sending cloudlet 141 to VM #33
+0.1: Broker: Sending cloudlet 142 to VM #34
+0.1: Broker: Sending cloudlet 143 to VM #35
+0.1: Broker: Sending cloudlet 144 to VM #36
+0.1: Broker: Sending cloudlet 145 to VM #37
+0.1: Broker: Sending cloudlet 146 to VM #38
+0.1: Broker: Sending cloudlet 147 to VM #39
+0.1: Broker: Sending cloudlet 148 to VM #40
+0.1: Broker: Sending cloudlet 149 to VM #41
+0.1: Broker: Sending cloudlet 150 to VM #42
+0.1: Broker: Sending cloudlet 151 to VM #43
+0.1: Broker: Sending cloudlet 152 to VM #44
+0.1: Broker: Sending cloudlet 153 to VM #45
+0.1: Broker: Sending cloudlet 154 to VM #46
+0.1: Broker: Sending cloudlet 155 to VM #47
+0.1: Broker: Sending cloudlet 156 to VM #48
+0.1: Broker: Sending cloudlet 157 to VM #49
+0.1: Broker: Sending cloudlet 158 to VM #50
+0.1: Broker: Sending cloudlet 159 to VM #51
+0.1: Broker: Sending cloudlet 160 to VM #52
+0.1: Broker: Sending cloudlet 161 to VM #53
+0.1: Broker: Sending cloudlet 162 to VM #0
+0.1: Broker: Sending cloudlet 163 to VM #1
+0.1: Broker: Sending cloudlet 164 to VM #2
+0.1: Broker: Sending cloudlet 165 to VM #3
+0.1: Broker: Sending cloudlet 166 to VM #4
+0.1: Broker: Sending cloudlet 167 to VM #5
+0.1: Broker: Sending cloudlet 168 to VM #6
+0.1: Broker: Sending cloudlet 169 to VM #7
+0.1: Broker: Sending cloudlet 170 to VM #8
+0.1: Broker: Sending cloudlet 171 to VM #9
+0.1: Broker: Sending cloudlet 172 to VM #10
+0.1: Broker: Sending cloudlet 173 to VM #11
+0.1: Broker: Sending cloudlet 174 to VM #12
+0.1: Broker: Sending cloudlet 175 to VM #13
+0.1: Broker: Sending cloudlet 176 to VM #14
+0.1: Broker: Sending cloudlet 177 to VM #15
+0.1: Broker: Sending cloudlet 178 to VM #16
+0.1: Broker: Sending cloudlet 179 to VM #17
+0.1: Broker: Sending cloudlet 180 to VM #18
+0.1: Broker: Sending cloudlet 181 to VM #19
+0.1: Broker: Sending cloudlet 182 to VM #20
+0.1: Broker: Sending cloudlet 183 to VM #21
+0.1: Broker: Sending cloudlet 184 to VM #22
+0.1: Broker: Sending cloudlet 185 to VM #23
+0.1: Broker: Sending cloudlet 186 to VM #24
+0.1: Broker: Sending cloudlet 187 to VM #25
+0.1: Broker: Sending cloudlet 188 to VM #26
+0.1: Broker: Sending cloudlet 189 to VM #27
+0.1: Broker: Sending cloudlet 190 to VM #28
+0.1: Broker: Sending cloudlet 191 to VM #29
+0.1: Broker: Sending cloudlet 192 to VM #30
+0.1: Broker: Sending cloudlet 193 to VM #31
+0.1: Broker: Sending cloudlet 194 to VM #32
+0.1: Broker: Sending cloudlet 195 to VM #33
+0.1: Broker: Sending cloudlet 196 to VM #34
+0.1: Broker: Sending cloudlet 197 to VM #35
+0.1: Broker: Sending cloudlet 198 to VM #36
+0.1: Broker: Sending cloudlet 199 to VM #37
+0.1: Broker: Sending cloudlet 200 to VM #38
+0.1: Broker: Sending cloudlet 201 to VM #39
+0.1: Broker: Sending cloudlet 202 to VM #40
+0.1: Broker: Sending cloudlet 203 to VM #41
+0.1: Broker: Sending cloudlet 204 to VM #42
+0.1: Broker: Sending cloudlet 205 to VM #43
+0.1: Broker: Sending cloudlet 206 to VM #44
+0.1: Broker: Sending cloudlet 207 to VM #45
+0.1: Broker: Sending cloudlet 208 to VM #46
+0.1: Broker: Sending cloudlet 209 to VM #47
+0.1: Broker: Sending cloudlet 210 to VM #48
+0.1: Broker: Sending cloudlet 211 to VM #49
+0.1: Broker: Sending cloudlet 212 to VM #50
+0.1: Broker: Sending cloudlet 213 to VM #51
+0.1: Broker: Sending cloudlet 214 to VM #52
+0.1: Broker: Sending cloudlet 215 to VM #53
+0.1: Broker: Sending cloudlet 216 to VM #0
+0.1: Broker: Sending cloudlet 217 to VM #1
+0.1: Broker: Sending cloudlet 218 to VM #2
+0.1: Broker: Sending cloudlet 219 to VM #3
+0.1: Broker: Sending cloudlet 220 to VM #4
+0.1: Broker: Sending cloudlet 221 to VM #5
+0.1: Broker: Sending cloudlet 222 to VM #6
+0.1: Broker: Sending cloudlet 223 to VM #7
+0.1: Broker: Sending cloudlet 224 to VM #8
+0.1: Broker: Sending cloudlet 225 to VM #9
+0.1: Broker: Sending cloudlet 226 to VM #10
+0.1: Broker: Sending cloudlet 227 to VM #11
+0.1: Broker: Sending cloudlet 228 to VM #12
+0.1: Broker: Sending cloudlet 229 to VM #13
+0.1: Broker: Sending cloudlet 230 to VM #14
+0.1: Broker: Sending cloudlet 231 to VM #15
+0.1: Broker: Sending cloudlet 232 to VM #16
+0.1: Broker: Sending cloudlet 233 to VM #17
+0.1: Broker: Sending cloudlet 234 to VM #18
+0.1: Broker: Sending cloudlet 235 to VM #19
+0.1: Broker: Sending cloudlet 236 to VM #20
+0.1: Broker: Sending cloudlet 237 to VM #21
+0.1: Broker: Sending cloudlet 238 to VM #22
+0.1: Broker: Sending cloudlet 239 to VM #23
+0.1: Broker: Sending cloudlet 240 to VM #24
+0.1: Broker: Sending cloudlet 241 to VM #25
+0.1: Broker: Sending cloudlet 242 to VM #26
+0.1: Broker: Sending cloudlet 243 to VM #27
+0.1: Broker: Sending cloudlet 244 to VM #28
+0.1: Broker: Sending cloudlet 245 to VM #29
+0.1: Broker: Sending cloudlet 246 to VM #30
+0.1: Broker: Sending cloudlet 247 to VM #31
+0.1: Broker: Sending cloudlet 248 to VM #32
+0.1: Broker: Sending cloudlet 249 to VM #33
+0.1: Broker: Sending cloudlet 250 to VM #34
+0.1: Broker: Sending cloudlet 251 to VM #35
+0.1: Broker: Sending cloudlet 252 to VM #36
+0.1: Broker: Sending cloudlet 253 to VM #37
+0.1: Broker: Sending cloudlet 254 to VM #38
+0.1: Broker: Sending cloudlet 255 to VM #39
+0.1: Broker: Sending cloudlet 256 to VM #40
+0.1: Broker: Sending cloudlet 257 to VM #41
+0.1: Broker: Sending cloudlet 258 to VM #42
+0.1: Broker: Sending cloudlet 259 to VM #43
+0.1: Broker: Sending cloudlet 260 to VM #44
+0.1: Broker: Sending cloudlet 261 to VM #45
+0.1: Broker: Sending cloudlet 262 to VM #46
+0.1: Broker: Sending cloudlet 263 to VM #47
+0.1: Broker: Sending cloudlet 264 to VM #48
+0.1: Broker: Sending cloudlet 265 to VM #49
+0.1: Broker: Sending cloudlet 266 to VM #50
+0.1: Broker: Sending cloudlet 267 to VM #51
+0.1: Broker: Sending cloudlet 268 to VM #52
+0.1: Broker: Sending cloudlet 269 to VM #53
+0.1: Broker: Sending cloudlet 270 to VM #0
+0.1: Broker: Sending cloudlet 271 to VM #1
+0.1: Broker: Sending cloudlet 272 to VM #2
+0.1: Broker: Sending cloudlet 273 to VM #3
+0.1: Broker: Sending cloudlet 274 to VM #4
+0.1: Broker: Sending cloudlet 275 to VM #5
+0.1: Broker: Sending cloudlet 276 to VM #6
+0.1: Broker: Sending cloudlet 277 to VM #7
+0.1: Broker: Sending cloudlet 278 to VM #8
+0.1: Broker: Sending cloudlet 279 to VM #9
+0.1: Broker: Sending cloudlet 280 to VM #10
+0.1: Broker: Sending cloudlet 281 to VM #11
+0.1: Broker: Sending cloudlet 282 to VM #12
+0.1: Broker: Sending cloudlet 283 to VM #13
+0.1: Broker: Sending cloudlet 284 to VM #14
+0.1: Broker: Sending cloudlet 285 to VM #15
+0.1: Broker: Sending cloudlet 286 to VM #16
+0.1: Broker: Sending cloudlet 287 to VM #17
+0.1: Broker: Sending cloudlet 288 to VM #18
+0.1: Broker: Sending cloudlet 289 to VM #19
+0.1: Broker: Sending cloudlet 290 to VM #20
+0.1: Broker: Sending cloudlet 291 to VM #21
+0.1: Broker: Sending cloudlet 292 to VM #22
+0.1: Broker: Sending cloudlet 293 to VM #23
+0.1: Broker: Sending cloudlet 294 to VM #24
+0.1: Broker: Sending cloudlet 295 to VM #25
+0.1: Broker: Sending cloudlet 296 to VM #26
+0.1: Broker: Sending cloudlet 297 to VM #27
+0.1: Broker: Sending cloudlet 298 to VM #28
+0.1: Broker: Sending cloudlet 299 to VM #29
+0.1: Broker: Sending cloudlet 300 to VM #30
+0.1: Broker: Sending cloudlet 301 to VM #31
+0.1: Broker: Sending cloudlet 302 to VM #32
+0.1: Broker: Sending cloudlet 303 to VM #33
+0.1: Broker: Sending cloudlet 304 to VM #34
+0.1: Broker: Sending cloudlet 305 to VM #35
+0.1: Broker: Sending cloudlet 306 to VM #36
+0.1: Broker: Sending cloudlet 307 to VM #37
+0.1: Broker: Sending cloudlet 308 to VM #38
+0.1: Broker: Sending cloudlet 309 to VM #39
+0.1: Broker: Sending cloudlet 310 to VM #40
+0.1: Broker: Sending cloudlet 311 to VM #41
+0.1: Broker: Sending cloudlet 312 to VM #42
+0.1: Broker: Sending cloudlet 313 to VM #43
+0.1: Broker: Sending cloudlet 314 to VM #44
+0.1: Broker: Sending cloudlet 315 to VM #45
+0.1: Broker: Sending cloudlet 316 to VM #46
+0.1: Broker: Sending cloudlet 317 to VM #47
+0.1: Broker: Sending cloudlet 318 to VM #48
+0.1: Broker: Sending cloudlet 319 to VM #49
+0.1: Broker: Sending cloudlet 320 to VM #50
+0.1: Broker: Sending cloudlet 321 to VM #51
+0.1: Broker: Sending cloudlet 322 to VM #52
+0.1: Broker: Sending cloudlet 323 to VM #53
+0.1: Broker: Sending cloudlet 324 to VM #0
+0.1: Broker: Sending cloudlet 325 to VM #1
+0.1: Broker: Sending cloudlet 326 to VM #2
+0.1: Broker: Sending cloudlet 327 to VM #3
+0.1: Broker: Sending cloudlet 328 to VM #4
+0.1: Broker: Sending cloudlet 329 to VM #5
+0.1: Broker: Sending cloudlet 330 to VM #6
+0.1: Broker: Sending cloudlet 331 to VM #7
+0.1: Broker: Sending cloudlet 332 to VM #8
+0.1: Broker: Sending cloudlet 333 to VM #9
+0.1: Broker: Sending cloudlet 334 to VM #10
+0.1: Broker: Sending cloudlet 335 to VM #11
+0.1: Broker: Sending cloudlet 336 to VM #12
+0.1: Broker: Sending cloudlet 337 to VM #13
+0.1: Broker: Sending cloudlet 338 to VM #14
+0.1: Broker: Sending cloudlet 339 to VM #15
+0.1: Broker: Sending cloudlet 340 to VM #16
+0.1: Broker: Sending cloudlet 341 to VM #17
+0.1: Broker: Sending cloudlet 342 to VM #18
+0.1: Broker: Sending cloudlet 343 to VM #19
+0.1: Broker: Sending cloudlet 344 to VM #20
+0.1: Broker: Sending cloudlet 345 to VM #21
+0.1: Broker: Sending cloudlet 346 to VM #22
+0.1: Broker: Sending cloudlet 347 to VM #23
+0.1: Broker: Sending cloudlet 348 to VM #24
+0.1: Broker: Sending cloudlet 349 to VM #25
+0.1: Broker: Sending cloudlet 350 to VM #26
+0.1: Broker: Sending cloudlet 351 to VM #27
+0.1: Broker: Sending cloudlet 352 to VM #28
+0.1: Broker: Sending cloudlet 353 to VM #29
+0.1: Broker: Sending cloudlet 354 to VM #30
+0.1: Broker: Sending cloudlet 355 to VM #31
+0.1: Broker: Sending cloudlet 356 to VM #32
+0.1: Broker: Sending cloudlet 357 to VM #33
+0.1: Broker: Sending cloudlet 358 to VM #34
+0.1: Broker: Sending cloudlet 359 to VM #35
+0.1: Broker: Sending cloudlet 360 to VM #36
+0.1: Broker: Sending cloudlet 361 to VM #37
+0.1: Broker: Sending cloudlet 362 to VM #38
+0.1: Broker: Sending cloudlet 363 to VM #39
+0.1: Broker: Sending cloudlet 364 to VM #40
+0.1: Broker: Sending cloudlet 365 to VM #41
+0.1: Broker: Sending cloudlet 366 to VM #42
+0.1: Broker: Sending cloudlet 367 to VM #43
+0.1: Broker: Sending cloudlet 368 to VM #44
+0.1: Broker: Sending cloudlet 369 to VM #45
+0.1: Broker: Sending cloudlet 370 to VM #46
+0.1: Broker: Sending cloudlet 371 to VM #47
+0.1: Broker: Sending cloudlet 372 to VM #48
+0.1: Broker: Sending cloudlet 373 to VM #49
+0.1: Broker: Sending cloudlet 374 to VM #50
+0.1: Broker: Sending cloudlet 375 to VM #51
+0.1: Broker: Sending cloudlet 376 to VM #52
+0.1: Broker: Sending cloudlet 377 to VM #53
+8.421999999999999: Broker: Cloudlet 71 received
+8.531999999999998: Broker: Cloudlet 95 received
+8.641999999999998: Broker: Cloudlet 8 received
+8.751999999999997: Broker: Cloudlet 50 received
+8.751999999999997: Broker: Cloudlet 52 received
+8.861999999999997: Broker: Cloudlet 38 received
+9.057999999999996: Broker: Cloudlet 7 received
+9.472999999999995: Broker: Cloudlet 26 received
+9.691999999999995: Broker: Cloudlet 21 received
+9.906999999999995: Broker: Cloudlet 20 received
+10.134999999999994: Broker: Cloudlet 0 received
+10.267999999999994: Broker: Cloudlet 65 received
+10.377999999999993: Broker: Cloudlet 18 received
+10.517999999999994: Broker: Cloudlet 29 received
+11.217999999999993: Broker: Cloudlet 12 received
+11.544999999999993: Broker: Cloudlet 62 received
+11.654999999999992: Broker: Cloudlet 74 received
+11.834999999999992: Broker: Cloudlet 48 received
+12.233999999999991: Broker: Cloudlet 41 received
+12.34399999999999: Broker: Cloudlet 49 received
+12.45399999999999: Broker: Cloudlet 80 received
+12.56399999999999: Broker: Cloudlet 53 received
+12.99699999999999: Broker: Cloudlet 4 received
+13.365999999999989: Broker: Cloudlet 28 received
+13.475999999999988: Broker: Cloudlet 2 received
+13.585999999999988: Broker: Cloudlet 77 received
+13.695999999999987: Broker: Cloudlet 27 received
+13.837999999999987: Broker: Cloudlet 33 received
+13.947999999999986: Broker: Cloudlet 30 received
+14.179999999999986: Broker: Cloudlet 51 received
+14.283: Broker: Cloudlet 25 received
+14.283: Broker: Cloudlet 89 received
+14.452: Broker: Cloudlet 39 received
+14.85: Broker: Cloudlet 101 received
+14.959999999999999: Broker: Cloudlet 23 received
+15.130999999999998: Broker: Cloudlet 19 received
+15.520999999999999: Broker: Cloudlet 3 received
+15.658: Broker: Cloudlet 107 received
+16.3: Broker: Cloudlet 36 received
+16.815: Broker: Cloudlet 1 received
+16.966: Broker: Cloudlet 15 received
+17.202: Broker: Cloudlet 45 received
+17.432000000000002: Broker: Cloudlet 31 received
+18.374000000000002: Broker: Cloudlet 5 received
+18.494000000000003: Broker: Cloudlet 134 received
+18.687: Broker: Cloudlet 59 received
+18.82: Broker: Cloudlet 35 received
+19.019000000000002: Broker: Cloudlet 56 received
+19.926000000000002: Broker: Cloudlet 46 received
+20.511000000000003: Broker: Cloudlet 43 received
+20.621000000000006: Broker: Cloudlet 17 received
+20.621000000000006: Broker: Cloudlet 102 received
+20.73100000000001: Broker: Cloudlet 98 received
+20.84100000000001: Broker: Cloudlet 11 received
+20.969: Broker: Cloudlet 32 received
+21.079000000000004: Broker: Cloudlet 34 received
+21.189000000000007: Broker: Cloudlet 170 received
+21.189000000000007: Broker: Cloudlet 16 received
+21.316000000000003: Broker: Cloudlet 83 received
+21.442: Broker: Cloudlet 13 received
+21.666: Broker: Cloudlet 6 received
+21.776000000000003: Broker: Cloudlet 9 received
+22.022000000000002: Broker: Cloudlet 203 received
+22.132000000000005: Broker: Cloudlet 106 received
+22.242000000000008: Broker: Cloudlet 44 received
+22.242000000000008: Broker: Cloudlet 47 received
+22.497: Broker: Cloudlet 86 received
+22.607000000000003: Broker: Cloudlet 14 received
+22.896: Broker: Cloudlet 104 received
+23.019000000000002: Broker: Cloudlet 158 received
+23.129000000000005: Broker: Cloudlet 93 received
+23.129000000000005: Broker: Cloudlet 42 received
+23.411: Broker: Cloudlet 68 received
+23.521000000000004: Broker: Cloudlet 22 received
+23.641000000000002: Broker: Cloudlet 92 received
+23.754: Broker: Cloudlet 37 received
+23.864000000000004: Broker: Cloudlet 116 received
+23.864000000000004: Broker: Cloudlet 24 received
+23.864000000000004: Broker: Cloudlet 81 received
+23.864000000000004: Broker: Cloudlet 40 received
+23.974000000000007: Broker: Cloudlet 61 received
+24.08400000000001: Broker: Cloudlet 10 received
+24.194000000000013: Broker: Cloudlet 103 received
+24.797000000000015: Broker: Cloudlet 75 received
+24.966000000000015: Broker: Cloudlet 128 received
+25.158000000000015: Broker: Cloudlet 73 received
+25.620000000000015: Broker: Cloudlet 161 received
+25.746000000000016: Broker: Cloudlet 125 received
+26.783000000000015: Broker: Cloudlet 85 received
+26.967000000000017: Broker: Cloudlet 137 received
+27.337000000000018: Broker: Cloudlet 146 received
+27.787000000000017: Broker: Cloudlet 197 received
+27.89700000000002: Broker: Cloudlet 66 received
+28.56800000000002: Broker: Cloudlet 72 received
+28.686000000000018: Broker: Cloudlet 182 received
+29.476000000000017: Broker: Cloudlet 149 received
+29.644000000000016: Broker: Cloudlet 55 received
+29.644000000000016: Broker: Cloudlet 242 received
+29.75400000000002: Broker: Cloudlet 87 received
+29.75400000000002: Broker: Cloudlet 88 received
+30.01100000000002: Broker: Cloudlet 82 received
+30.364000000000022: Broker: Cloudlet 97 received
+30.591000000000022: Broker: Cloudlet 194 received
+30.701000000000025: Broker: Cloudlet 84 received
+30.820000000000025: Broker: Cloudlet 79 received
+30.930000000000028: Broker: Cloudlet 110 received
+31.13200000000003: Broker: Cloudlet 152 received
+31.37900000000003: Broker: Cloudlet 185 received
+31.489000000000033: Broker: Cloudlet 69 received
+31.757000000000033: Broker: Cloudlet 99 received
+31.913000000000032: Broker: Cloudlet 96 received
+32.71600000000003: Broker: Cloudlet 115 received
+33.09300000000003: Broker: Cloudlet 135 received
+33.20300000000003: Broker: Cloudlet 54 received
+33.31300000000003: Broker: Cloudlet 119 received
+33.43100000000003: Broker: Cloudlet 257 received
+33.54100000000003: Broker: Cloudlet 58 received
+33.68500000000003: Broker: Cloudlet 143 received
+33.79500000000003: Broker: Cloudlet 131 received
+33.93200000000003: Broker: Cloudlet 188 received
+34.12100000000003: Broker: Cloudlet 57 received
+34.33700000000003: Broker: Cloudlet 155 received
+34.44700000000003: Broker: Cloudlet 224 received
+34.55700000000003: Broker: Cloudlet 167 received
+35.01200000000003: Broker: Cloudlet 160 received
+35.27700000000003: Broker: Cloudlet 278 received
+35.60300000000003: Broker: Cloudlet 212 received
+35.85000000000003: Broker: Cloudlet 90 received
+36.07900000000003: Broker: Cloudlet 100 received
+36.37100000000003: Broker: Cloudlet 209 received
+36.48100000000003: Broker: Cloudlet 70 received
+36.48100000000003: Broker: Cloudlet 105 received
+36.86800000000003: Broker: Cloudlet 156 received
+37.77100000000003: Broker: Cloudlet 176 received
+38.31000000000003: Broker: Cloudlet 215 received
+38.772000000000034: Broker: Cloudlet 67 received
+39.183000000000035: Broker: Cloudlet 139 received
+39.293000000000035: Broker: Cloudlet 147 received
+39.92600000000004: Broker: Cloudlet 290 received
+40.03600000000004: Broker: Cloudlet 129 received
+40.19100000000004: Broker: Cloudlet 173 received
+40.30100000000004: Broker: Cloudlet 64 received
+40.41400000000004: Broker: Cloudlet 60 received
+40.74500000000004: Broker: Cloudlet 127 received
+40.85500000000004: Broker: Cloudlet 113 received
+40.85500000000004: Broker: Cloudlet 91 received
+40.96500000000004: Broker: Cloudlet 63 received
+41.07500000000004: Broker: Cloudlet 94 received
+41.18500000000004: Broker: Cloudlet 76 received
+41.18500000000004: Broker: Cloudlet 150 received
+42.08800000000004: Broker: Cloudlet 164 received
+42.198000000000036: Broker: Cloudlet 179 received
+42.63000000000004: Broker: Cloudlet 206 received
+42.74000000000004: Broker: Cloudlet 112 received
+42.74000000000004: Broker: Cloudlet 140 received
+42.99600000000004: Broker: Cloudlet 191 received
+43.10600000000004: Broker: Cloudlet 123 received
+43.409000000000034: Broker: Cloudlet 153 received
+43.704000000000036: Broker: Cloudlet 221 received
+43.814000000000036: Broker: Cloudlet 233 received
+43.924000000000035: Broker: Cloudlet 296 received
+44.18400000000003: Broker: Cloudlet 236 received
+44.714000000000034: Broker: Cloudlet 120 received
+44.824000000000034: Broker: Cloudlet 266 received
+44.93400000000003: Broker: Cloudlet 151 received
+44.93400000000003: Broker: Cloudlet 263 received
+44.93400000000003: Broker: Cloudlet 320 received
+45.04400000000003: Broker: Cloudlet 210 received
+45.15400000000003: Broker: Cloudlet 311 received
+45.37500000000003: Broker: Cloudlet 227 received
+45.71200000000003: Broker: Cloudlet 109 received
+45.82200000000003: Broker: Cloudlet 157 received
+45.93200000000003: Broker: Cloudlet 305 received
+46.50000000000003: Broker: Cloudlet 122 received
+46.83800000000003: Broker: Cloudlet 230 received
+46.94800000000003: Broker: Cloudlet 138 received
+47.05800000000003: Broker: Cloudlet 78 received
+47.18600000000003: Broker: Cloudlet 200 received
+47.57900000000003: Broker: Cloudlet 254 received
+47.74300000000003: Broker: Cloudlet 154 received
+47.85300000000003: Broker: Cloudlet 239 received
+48.10400000000003: Broker: Cloudlet 121 received
+48.38400000000003: Broker: Cloudlet 245 received
+48.49400000000003: Broker: Cloudlet 269 received
+50.26100000000003: Broker: Cloudlet 126 received
+50.45700000000003: Broker: Cloudlet 133 received
+50.60500000000003: Broker: Cloudlet 169 received
+50.71500000000003: Broker: Cloudlet 204 received
+50.82500000000003: Broker: Cloudlet 251 received
+51.15400000000003: Broker: Cloudlet 141 received
+51.35200000000003: Broker: Cloudlet 299 received
+51.46200000000003: Broker: Cloudlet 166 received
+51.74800000000003: Broker: Cloudlet 136 received
+51.85800000000003: Broker: Cloudlet 201 received
+51.85800000000003: Broker: Cloudlet 148 received
+52.177000000000035: Broker: Cloudlet 144 received
+52.287000000000035: Broker: Cloudlet 124 received
+52.397000000000034: Broker: Cloudlet 350 received
+52.50700000000003: Broker: Cloudlet 275 received
+53.17900000000003: Broker: Cloudlet 260 received
+53.42700000000003: Broker: Cloudlet 248 received
+53.53700000000003: Broker: Cloudlet 142 received
+53.76500000000003: Broker: Cloudlet 332 received
+53.87500000000003: Broker: Cloudlet 365 received
+53.98500000000003: Broker: Cloudlet 281 received
+54.49300000000003: Broker: Cloudlet 218 received
+54.78100000000003: Broker: Cloudlet 359 received
+54.919000000000025: Broker: Cloudlet 108 received
+55.072000000000024: Broker: Cloudlet 159 received
+55.315000000000026: Broker: Cloudlet 335 received
+55.49300000000002: Broker: Cloudlet 205 received
+55.60300000000002: Broker: Cloudlet 111 received
+56.02700000000002: Broker: Cloudlet 314 received
+56.13700000000002: Broker: Cloudlet 132 received
+56.13700000000002: Broker: Cloudlet 302 received
+56.453000000000024: Broker: Cloudlet 181 received
+56.59400000000002: Broker: Cloudlet 374 received
+56.79300000000002: Broker: Cloudlet 214 received
+56.90300000000002: Broker: Cloudlet 117 received
+57.01300000000002: Broker: Cloudlet 189 received
+57.26800000000002: Broker: Cloudlet 114 received
+57.581000000000024: Broker: Cloudlet 293 received
+57.94900000000003: Broker: Cloudlet 272 received
+58.059000000000026: Broker: Cloudlet 317 received
+58.169000000000025: Broker: Cloudlet 344 received
+58.169000000000025: Broker: Cloudlet 371 received
+58.374000000000024: Broker: Cloudlet 341 received
+58.904000000000025: Broker: Cloudlet 193 received
+59.014000000000024: Broker: Cloudlet 130 received
+59.645000000000024: Broker: Cloudlet 223 received
+59.889000000000024: Broker: Cloudlet 323 received
+60.081000000000024: Broker: Cloudlet 183 received
+60.191000000000024: Broker: Cloudlet 174 received
+60.46400000000003: Broker: Cloudlet 284 received
+60.57400000000003: Broker: Cloudlet 287 received
+60.684000000000026: Broker: Cloudlet 177 received
+60.794000000000025: Broker: Cloudlet 175 received
+60.904000000000025: Broker: Cloudlet 377 received
+61.017000000000024: Broker: Cloudlet 353 received
+61.861000000000026: Broker: Cloudlet 356 received
+62.135000000000026: Broker: Cloudlet 178 received
+62.245000000000026: Broker: Cloudlet 187 received
+62.355000000000025: Broker: Cloudlet 145 received
+62.76600000000003: Broker: Cloudlet 211 received
+62.983000000000025: Broker: Cloudlet 329 received
+63.099000000000025: Broker: Cloudlet 338 received
+63.34100000000002: Broker: Cloudlet 118 received
+63.92600000000002: Broker: Cloudlet 208 received
+64.31900000000002: Broker: Cloudlet 347 received
+64.43400000000001: Broker: Cloudlet 196 received
+64.552: Broker: Cloudlet 308 received
+64.69300000000001: Broker: Cloudlet 192 received
+64.85900000000001: Broker: Cloudlet 326 received
+64.96900000000001: Broker: Cloudlet 255 received
+65.48200000000001: Broker: Cloudlet 207 received
+65.59200000000001: Broker: Cloudlet 362 received
+67.00400000000002: Broker: Cloudlet 180 received
+67.11400000000002: Broker: Cloudlet 235 received
+67.22400000000002: Broker: Cloudlet 213 received
+67.51100000000002: Broker: Cloudlet 264 received
+68.06600000000003: Broker: Cloudlet 163 received
+68.66100000000003: Broker: Cloudlet 184 received
+68.93400000000003: Broker: Cloudlet 268 received
+69.13000000000002: Broker: Cloudlet 171 received
+69.24000000000002: Broker: Cloudlet 168 received
+69.35000000000002: Broker: Cloudlet 228 received
+69.46000000000002: Broker: Cloudlet 229 received
+69.57000000000002: Broker: Cloudlet 220 received
+69.57000000000002: Broker: Cloudlet 368 received
+69.88100000000003: Broker: Cloudlet 198 received
+70.22400000000003: Broker: Cloudlet 258 received
+71.61100000000003: Broker: Cloudlet 199 received
+71.72100000000003: Broker: Cloudlet 190 received
+72.83200000000004: Broker: Cloudlet 237 received
+74.23900000000003: Broker: Cloudlet 162 received
+74.34900000000003: Broker: Cloudlet 246 received
+74.34900000000003: Broker: Cloudlet 195 received
+74.45900000000003: Broker: Cloudlet 309 received
+74.85200000000003: Broker: Cloudlet 202 received
+75.88700000000003: Broker: Cloudlet 259 received
+76.67600000000003: Broker: Cloudlet 265 received
+76.99600000000002: Broker: Cloudlet 277 received
+77.31100000000002: Broker: Cloudlet 267 received
+77.44900000000003: Broker: Cloudlet 282 received
+77.79700000000003: Broker: Cloudlet 243 received
+77.92600000000003: Broker: Cloudlet 261 received
+78.16600000000003: Broker: Cloudlet 172 received
+78.49200000000002: Broker: Cloudlet 186 received
+78.80800000000002: Broker: Cloudlet 312 received
+79.24500000000002: Broker: Cloudlet 165 received
+80.00800000000002: Broker: Cloudlet 222 received
+80.11800000000002: Broker: Cloudlet 247 received
+80.60100000000003: Broker: Cloudlet 250 received
+80.96800000000003: Broker: Cloudlet 232 received
+81.37300000000003: Broker: Cloudlet 283 received
+81.90800000000003: Broker: Cloudlet 252 received
+84.26600000000003: Broker: Cloudlet 231 received
+84.56300000000003: Broker: Cloudlet 256 received
+85.47300000000003: Broker: Cloudlet 322 received
+85.58300000000003: Broker: Cloudlet 241 received
+86.12100000000002: Broker: Cloudlet 249 received
+86.71300000000002: Broker: Cloudlet 297 received
+87.06200000000003: Broker: Cloudlet 234 received
+87.33600000000003: Broker: Cloudlet 321 received
+87.67200000000003: Broker: Cloudlet 238 received
+87.78200000000002: Broker: Cloudlet 262 received
+87.89200000000002: Broker: Cloudlet 300 received
+88.02800000000002: Broker: Cloudlet 315 received
+88.69300000000003: Broker: Cloudlet 225 received
+88.91300000000003: Broker: Cloudlet 318 received
+89.24400000000003: Broker: Cloudlet 244 received
+89.35400000000003: Broker: Cloudlet 219 received
+89.35400000000003: Broker: Cloudlet 289 received
+89.46400000000003: Broker: Cloudlet 291 received
+90.38500000000003: Broker: Cloudlet 286 received
+91.15600000000003: Broker: Cloudlet 274 received
+91.34700000000004: Broker: Cloudlet 336 received
+91.53500000000004: Broker: Cloudlet 319 received
+91.74700000000004: Broker: Cloudlet 217 received
+91.97800000000004: Broker: Cloudlet 253 received
+93.19400000000003: Broker: Cloudlet 240 received
+93.89700000000003: Broker: Cloudlet 216 received
+94.30000000000004: Broker: Cloudlet 285 received
+94.70900000000005: Broker: Cloudlet 226 received
+94.81900000000005: Broker: Cloudlet 366 received
+96.19000000000004: Broker: Cloudlet 363 received
+96.79000000000003: Broker: Cloudlet 279 received
+96.90000000000003: Broker: Cloudlet 306 received
+97.01000000000003: Broker: Cloudlet 369 received
+97.80000000000004: Broker: Cloudlet 313 received
+98.10900000000004: Broker: Cloudlet 304 received
+98.30700000000003: Broker: Cloudlet 372 received
+98.50900000000003: Broker: Cloudlet 288 received
+100.16200000000003: Broker: Cloudlet 331 received
+101.74900000000004: Broker: Cloudlet 301 received
+102.42700000000004: Broker: Cloudlet 345 received
+102.66400000000003: Broker: Cloudlet 292 received
+103.27700000000003: Broker: Cloudlet 316 received
+103.41100000000003: Broker: Cloudlet 276 received
+103.79200000000003: Broker: Cloudlet 307 received
+104.60100000000003: Broker: Cloudlet 280 received
+104.71100000000003: Broker: Cloudlet 337 received
+104.71100000000003: Broker: Cloudlet 351 received
+105.11900000000003: Broker: Cloudlet 303 received
+105.76400000000002: Broker: Cloudlet 376 received
+106.19800000000002: Broker: Cloudlet 298 received
+106.30800000000002: Broker: Cloudlet 354 received
+106.41800000000002: Broker: Cloudlet 273 received
+107.62400000000002: Broker: Cloudlet 310 received
+108.05400000000003: Broker: Cloudlet 343 received
+109.11300000000003: Broker: Cloudlet 295 received
+109.40700000000002: Broker: Cloudlet 271 received
+109.70500000000003: Broker: Cloudlet 375 received
+110.66000000000003: Broker: Cloudlet 333 received
+111.58800000000002: Broker: Cloudlet 294 received
+111.71200000000002: Broker: Cloudlet 270 received
+111.90400000000001: Broker: Cloudlet 360 received
+112.13100000000001: Broker: Cloudlet 346 received
+112.42400000000002: Broker: Cloudlet 339 received
+112.53500000000003: Broker: Cloudlet 328 received
+113.11200000000002: Broker: Cloudlet 355 received
+113.56400000000002: Broker: Cloudlet 373 received
+113.67400000000002: Broker: Cloudlet 370 received
+113.82200000000002: Broker: Cloudlet 342 received
+113.93200000000002: Broker: Cloudlet 367 received
+114.16600000000001: Broker: Cloudlet 340 received
+115.111: Broker: Cloudlet 334 received
+117.35300000000001: Broker: Cloudlet 358 received
+117.46300000000001: Broker: Cloudlet 352 received
+117.79100000000001: Broker: Cloudlet 357 received
+120.278: Broker: Cloudlet 324 received
+121.424: Broker: Cloudlet 327 received
+122.253: Broker: Cloudlet 364 received
+123.489: Broker: Cloudlet 361 received
+125.47800000000001: Broker: Cloudlet 330 received
+126.25500000000001: Broker: Cloudlet 325 received
+126.36500000000001: Broker: Cloudlet 349 received
+130.17000000000002: Broker: Cloudlet 348 received
+130.17000000000002: Broker: All Cloudlets executed. Finishing...
+130.17000000000002: Broker: Destroying VM #0
+130.17000000000002: Broker: Destroying VM #1
+130.17000000000002: Broker: Destroying VM #2
+130.17000000000002: Broker: Destroying VM #3
+130.17000000000002: Broker: Destroying VM #4
+130.17000000000002: Broker: Destroying VM #5
+130.17000000000002: Broker: Destroying VM #6
+130.17000000000002: Broker: Destroying VM #7
+130.17000000000002: Broker: Destroying VM #8
+130.17000000000002: Broker: Destroying VM #9
+130.17000000000002: Broker: Destroying VM #10
+130.17000000000002: Broker: Destroying VM #11
+130.17000000000002: Broker: Destroying VM #12
+130.17000000000002: Broker: Destroying VM #13
+130.17000000000002: Broker: Destroying VM #14
+130.17000000000002: Broker: Destroying VM #15
+130.17000000000002: Broker: Destroying VM #16
+130.17000000000002: Broker: Destroying VM #17
+130.17000000000002: Broker: Destroying VM #18
+130.17000000000002: Broker: Destroying VM #19
+130.17000000000002: Broker: Destroying VM #20
+130.17000000000002: Broker: Destroying VM #21
+130.17000000000002: Broker: Destroying VM #22
+130.17000000000002: Broker: Destroying VM #23
+130.17000000000002: Broker: Destroying VM #24
+130.17000000000002: Broker: Destroying VM #25
+130.17000000000002: Broker: Destroying VM #26
+130.17000000000002: Broker: Destroying VM #27
+130.17000000000002: Broker: Destroying VM #28
+130.17000000000002: Broker: Destroying VM #29
+130.17000000000002: Broker: Destroying VM #30
+130.17000000000002: Broker: Destroying VM #31
+130.17000000000002: Broker: Destroying VM #32
+130.17000000000002: Broker: Destroying VM #33
+130.17000000000002: Broker: Destroying VM #34
+130.17000000000002: Broker: Destroying VM #35
+130.17000000000002: Broker: Destroying VM #36
+130.17000000000002: Broker: Destroying VM #37
+130.17000000000002: Broker: Destroying VM #38
+130.17000000000002: Broker: Destroying VM #39
+130.17000000000002: Broker: Destroying VM #40
+130.17000000000002: Broker: Destroying VM #41
+130.17000000000002: Broker: Destroying VM #42
+130.17000000000002: Broker: Destroying VM #43
+130.17000000000002: Broker: Destroying VM #44
+130.17000000000002: Broker: Destroying VM #45
+130.17000000000002: Broker: Destroying VM #46
+130.17000000000002: Broker: Destroying VM #47
+130.17000000000002: Broker: Destroying VM #48
+130.17000000000002: Broker: Destroying VM #49
+130.17000000000002: Broker: Destroying VM #50
+130.17000000000002: Broker: Destroying VM #51
+130.17000000000002: Broker: Destroying VM #52
+130.17000000000002: Broker: Destroying VM #53
+Broker is shutting down...
+Simulation: No more future events
+CloudInformationService: Notify all CloudSim entities for shutting down.
+Datacenter_0 is shutting down...
+Broker is shutting down...
+Simulation completed.
+Simulation completed.
+
+Cloudlet  VM  Host  Status       Length(MI)   DC submit(s)  Start(s)  Finish(s)  Response(s)
+       0   0     0  Success           10035          0.100     0.100     10.135       10.135
+       1   1     0  Success           16715          0.100     0.100     16.815       16.815
+       2   2     0  Success           13269          0.100     0.100     13.476       13.476
+       3   3     0  Success           15421          0.100     0.100     15.521       15.521
+       4   4     0  Success           12897          0.100     0.100     12.997       12.997
+       5   5     0  Success           18274          0.100     0.100     18.374       18.374
+       6   6     1  Success           21566          0.100     0.100     21.666       21.666
+       7   7     1  Success            8958          0.100     0.100      9.058        9.058
+       8   8     1  Success            8467          0.100     0.100      8.642        8.642
+       9   9     1  Success           21617          0.100     0.100     21.776       21.776
+      10  10     1  Success           23955          0.100     0.100     24.084       24.084
+      11  11     1  Success           20679          0.100     0.100     20.841       20.841
+      12  12     2  Success           11118          0.100     0.100     11.218       11.218
+      13  13     2  Success           21342          0.100     0.100     21.442       21.442
+      14  14     2  Success           22418          0.100     0.100     22.607       22.607
+      15  15     2  Success           16866          0.100     0.100     16.966       16.966
+      16  16     2  Success           21038          0.100     0.100     21.189       21.189
+      17  17     2  Success           20444          0.100     0.100     20.621       20.621
+      18  18     3  Success           10188          0.100     0.100     10.378       10.378
+      19  19     3  Success           15031          0.100     0.100     15.131       15.131
+      20  20     3  Success            9807          0.100     0.100      9.907        9.907
+      21  21     3  Success            9592          0.100     0.100      9.692        9.692
+      22  22     3  Success           23332          0.100     0.100     23.521       23.521
+      23  23     3  Success           14799          0.100     0.100     14.960       14.960
+      24  24     4  Success           23747          0.100     0.100     23.864       23.864
+      25  25     4  Success           14166          0.100     0.100     14.283       14.283
+      26  26     4  Success            9373          0.100     0.100      9.473        9.473
+      27  27     4  Success           13511          0.100     0.100     13.696       13.696
+      28  28     4  Success           13266          0.100     0.100     13.366       13.366
+      29  29     4  Success           10418          0.100     0.100     10.518       10.518
+      30  30     5  Success           13792          0.100     0.100     13.948       13.948
+      31  31     5  Success           17332          0.100     0.100     17.432       17.432
+      32  32     5  Success           20869          0.100     0.100     20.969       20.969
+      33  33     5  Success           13738          0.100     0.100     13.838       13.838
+      34  34     5  Success           20965          0.100     0.100     21.079       21.079
+      35  35     5  Success           18720          0.100     0.100     18.820       18.820
+      36  36     6  Success           16200          0.100     0.100     16.300       16.300
+      37  37     6  Success           23654          0.100     0.100     23.754       23.754
+      38  38     6  Success            8746          0.100     0.100      8.862        8.862
+      39  39     6  Success           14352          0.100     0.100     14.452       14.452
+      40  40     6  Success           23660          0.100     0.100     23.864       23.864
+      41  41     6  Success           12134          0.100     0.100     12.234       12.234
+      42  42     7  Success           22952          0.100     0.100     23.129       23.129
+      43  43     7  Success           20411          0.100     0.100     20.511       20.511
+      44  44     7  Success           22102          0.100     0.100     22.242       22.242
+      45  45     7  Success           17102          0.100     0.100     17.202       17.202
+      46  46     7  Success           19826          0.100     0.100     19.926       19.926
+      47  47     7  Success           22058          0.100     0.100     22.242       22.242
+      48  48     8  Success           11735          0.100     0.100     11.835       11.835
+      49  49     8  Success           12139          0.100     0.100     12.344       12.344
+      50  50     8  Success            8600          0.100     0.100      8.752        8.752
+      51  51     8  Success           14080          0.100     0.100     14.180       14.180
+      52  52     8  Success            8564          0.100     0.100      8.752        8.752
+      53  53     8  Success           12414          0.100     0.100     12.564       12.564
+      54   0     0  Success           23049          0.100    10.135     33.203       33.203
+      55   1     0  Success           12829          0.100    16.815     29.644       29.644
+      56   2     0  Success           18919          0.100     0.100     19.019       19.019
+      57   3     0  Success           18600          0.100    15.521     34.121       34.121
+      58   4     0  Success           20494          0.100    12.997     33.541       33.541
+      59   5     0  Success           18587          0.100     0.100     18.687       18.687
+      60   6     1  Success           18748          0.100    21.666     40.414       40.414
+      61   7     1  Success           14833          0.100     9.058     23.974       23.974
+      62   8     1  Success           11445          0.100     0.100     11.545       11.545
+      63   9     1  Success           19163          0.100    21.776     40.965       40.965
+      64  10     1  Success           16116          0.100    24.084     40.301       40.301
+      65  11     1  Success           10168          0.100     0.100     10.268       10.268
+      66  12     2  Success           16625          0.100    11.218     27.897       27.897
+      67  13     2  Success           17330          0.100    21.442     38.772       38.772
+      68  14     2  Success           23311          0.100     0.100     23.411       23.411
+      69  15     2  Success           14437          0.100    16.966     31.489       31.489
+      70  16     2  Success           15224          0.100    21.189     36.481       36.481
+      71  17     2  Success            8322          0.100     0.100      8.422        8.422
+      72  18     3  Success           18190          0.100    10.378     28.568       28.568
+      73  19     3  Success           10027          0.100    15.131     25.158       25.158
+      74  20     3  Success           11511          0.100     0.100     11.655       11.655
+      75  21     3  Success           15105          0.100     9.692     24.797       24.797
+      76  22     3  Success           17627          0.100    23.521     41.185       41.185
+      77  23     3  Success           13388          0.100     0.100     13.586       13.586
+      78  24     4  Success           23102          0.100    23.864     47.058       47.058
+      79  25     4  Success           16537          0.100    14.283     30.820       30.820
+      80  26     4  Success           12288          0.100     0.100     12.454       12.454
+      81  27     4  Success           10132          0.100    13.696     23.864       23.864
+      82  28     4  Success           16645          0.100    13.366     30.011       30.011
+      83  29     4  Success           21216          0.100     0.100     21.316       21.316
+      84  30     5  Success           16715          0.100    13.948     30.701       30.701
+      85  31     5  Success            9351          0.100    17.432     26.783       26.783
+      86  32     5  Success           22397          0.100     0.100     22.497       22.497
+      87  33     5  Success           15878          0.100    13.838     29.754       29.754
+      88  34     5  Success            8659          0.100    21.079     29.754       29.754
+      89  35     5  Success           14183          0.100     0.100     14.283       14.283
+      90  36     6  Success           19550          0.100    16.300     35.850       35.850
+      91  37     6  Success           17089          0.100    23.754     40.855       40.855
+      92  38     6  Success           23541          0.100     0.100     23.641       23.641
+      93  39     6  Success            8596          0.100    14.452     23.129       23.129
+      94  40     6  Success           17170          0.100    23.864     41.075       41.075
+      95  41     6  Success            8372          0.100     0.100      8.532        8.532
+      96  42     7  Success            8784          0.100    23.129     31.913       31.913
+      97  43     7  Success            9853          0.100    20.511     30.364       30.364
+      98  44     7  Success           20528          0.100     0.100     20.731       20.731
+      99  45     7  Success           14555          0.100    17.202     31.757       31.757
+     100  46     7  Success           16153          0.100    19.926     36.079       36.079
+     101  47     7  Success           14750          0.100     0.100     14.850       14.850
+     102  48     8  Success            8784          0.100    11.835     20.621       20.621
+     103  49     8  Success           11842          0.100    12.344     24.194       24.194
+     104  50     8  Success           22796          0.100     0.100     22.896       22.896
+     105  51     8  Success           22276          0.100    14.180     36.481       36.481
+     106  52     8  Success           13352          0.100     8.752     22.132       22.132
+     107  53     8  Success           15558          0.100     0.100     15.658       15.658
+     108   0     0  Success           21716          0.100    33.203     54.919       54.919
+     109   1     0  Success           16068          0.100    29.644     45.712       45.712
+     110   2     0  Success           17349          0.100    13.476     30.930       30.930
+     111   3     0  Success           21379          0.100    34.121     55.603       55.603
+     112   4     0  Success            9156          0.100    33.541     42.740       42.740
+     113   5     0  Success           22446          0.100    18.374     40.855       40.855
+     114   6     1  Success           16854          0.100    40.414     57.268       57.268
+     115   7     1  Success            8742          0.100    23.974     32.716       32.716
+     116   8     1  Success           15163          0.100     8.642     23.864       23.864
+     117   9     1  Success           15843          0.100    40.965     56.903       56.903
+     118  10     1  Success           23040          0.100    40.301     63.341       63.341
+     119  11     1  Success           23037          0.100    10.268     33.313       33.313
+     120  12     2  Success           16817          0.100    27.897     44.714       44.714
+     121  13     2  Success            9332          0.100    38.772     48.104       48.104
+     122  14     2  Success           23893          0.100    22.607     46.500       46.500
+     123  15     2  Success           11605          0.100    31.489     43.106       43.106
+     124  16     2  Success           15701          0.100    36.481     52.287       52.287
+     125  17     2  Success           17324          0.100     8.422     25.746       25.746
+     126  18     3  Success           21693          0.100    28.568     50.261       50.261
+     127  19     3  Success           15587          0.100    25.158     40.745       40.745
+     128  20     3  Success           15059          0.100     9.907     24.966       24.966
+     129  21     3  Success           15220          0.100    24.797     40.036       40.036
+     130  22     3  Success           17805          0.100    41.185     59.014       59.014
+     131  23     3  Success           20190          0.100    13.586     33.795       33.795
+     132  24     4  Success            9065          0.100    47.058     56.137       56.137
+     133  25     4  Success           19637          0.100    30.820     50.457       50.457
+     134  26     4  Success            9021          0.100     9.473     18.494       18.494
+     135  27     4  Success            9229          0.100    23.864     33.093       33.093
+     136  28     4  Success           21737          0.100    30.011     51.748       51.748
+     137  29     4  Success           16449          0.100    10.518     26.967       26.967
+     138  30     5  Success           16174          0.100    30.701     46.948       46.948
+     139  31     5  Success           12400          0.100    26.783     39.183       39.183
+     140  32     5  Success           21664          0.100    20.969     42.740       42.740
+     141  33     5  Success           21400          0.100    29.754     51.154       51.154
+     142  34     5  Success           23761          0.100    29.754     53.537       53.537
+     143  35     5  Success           19402          0.100    14.283     33.685       33.685
+     144  36     6  Success           16327          0.100    35.850     52.177       52.177
+     145  37     6  Success           21498          0.100    40.855     62.355       62.355
+     146  38     6  Success           18475          0.100     8.862     27.337       27.337
+     147  39     6  Success           16147          0.100    23.129     39.293       39.293
+     148  40     6  Success           10754          0.100    41.075     51.858       51.858
+     149  41     6  Success           20944          0.100     8.532     29.476       29.476
+     150  42     7  Success            9171          0.100    31.913     41.185       41.185
+     151  43     7  Success           14516          0.100    30.364     44.934       44.934
+     152  44     7  Success           10401          0.100    20.731     31.132       31.132
+     153  45     7  Success           11652          0.100    31.757     43.409       43.409
+     154  46     7  Success           11664          0.100    36.079     47.743       47.743
+     155  47     7  Success           19487          0.100    14.850     34.337       34.337
+     156  48     8  Success           16247          0.100    20.621     36.868       36.868
+     157  49     8  Success           21524          0.100    24.194     45.822       45.822
+     158  50     8  Success           14267          0.100     8.752     23.019       23.019
+     159  51     8  Success           18591          0.100    36.481     55.072       55.072
+     160  52     8  Success           12880          0.100    22.132     35.012       35.012
+     161  53     8  Success           13056          0.100    12.564     25.620       25.620
+     162   0     0  Success           19320          0.100    54.919     74.239       74.239
+     163   1     0  Success           22354          0.100    45.712     68.066       68.066
+     164   2     0  Success           23069          0.100    19.019     42.088       42.088
+     165   3     0  Success           23642          0.100    55.603     79.245       79.245
+     166   4     0  Success            8679          0.100    42.740     51.462       51.462
+     167   5     0  Success           15767          0.100    18.687     34.557       34.557
+     168   6     1  Success           11926          0.100    57.268     69.240       69.240
+     169   7     1  Success           17889          0.100    32.716     50.605       50.605
+     170   8     1  Success            9594          0.100    11.545     21.189       21.189
+     171   9     1  Success           12227          0.100    56.903     69.130       69.130
+     172  10     1  Success           14825          0.100    63.341     78.166       78.166
+     173  11     1  Success           19350          0.100    20.841     40.191       40.191
+     174  12     2  Success           15387          0.100    44.714     60.191       60.191
+     175  13     2  Success           12638          0.100    48.104     60.794       60.794
+     176  14     2  Success           14360          0.100    23.411     37.771       37.771
+     177  15     2  Success           17532          0.100    43.106     60.684       60.684
+     178  16     2  Success            9848          0.100    52.287     62.135       62.135
+     179  17     2  Success           21537          0.100    20.621     42.198       42.198
+     180  18     3  Success           16743          0.100    50.261     67.004       67.004
+     181  19     3  Success           15708          0.100    40.745     56.453       56.453
+     182  20     3  Success           17031          0.100    11.655     28.686       28.686
+     183  21     3  Success           20045          0.100    40.036     60.081       60.081
+     184  22     3  Success            9647          0.100    59.014     68.661       68.661
+     185  23     3  Success           16419          0.100    14.960     31.379       31.379
+     186  24     4  Success           22355          0.100    56.137     78.492       78.492
+     187  25     4  Success           11740          0.100    50.457     62.245       62.245
+     188  26     4  Success           21478          0.100    12.454     33.932       33.932
+     189  27     4  Success           23887          0.100    33.093     57.013       57.013
+     190  28     4  Success           19964          0.100    51.748     71.721       71.721
+     191  29     4  Success           21680          0.100    21.316     42.996       42.996
+     192  30     5  Success           17745          0.100    46.948     64.693       64.693
+     193  31     5  Success           19721          0.100    39.183     58.904       58.904
+     194  32     5  Success            8094          0.100    22.497     30.591       30.591
+     195  33     5  Success           23131          0.100    51.154     74.349       74.349
+     196  34     5  Success           10897          0.100    53.537     64.434       64.434
+     197  35     5  Success            8967          0.100    18.820     27.787       27.787
+     198  36     6  Success           17704          0.100    52.177     69.881       69.881
+     199  37     6  Success            9256          0.100    62.355     71.611       71.611
+     200  38     6  Success           23545          0.100    23.641     47.186       47.186
+     201  39     6  Success           12507          0.100    39.293     51.858       51.858
+     202  40     6  Success           22994          0.100    51.858     74.852       74.852
+     203  41     6  Success            9788          0.100    12.234     22.022       22.022
+     204  42     7  Success            9472          0.100    41.185     50.715       50.715
+     205  43     7  Success           10559          0.100    44.934     55.493       55.493
+     206  44     7  Success           20388          0.100    22.242     42.630       42.630
+     207  45     7  Success           22073          0.100    43.409     65.482       65.482
+     208  46     7  Success           16183          0.100    47.743     63.926       63.926
+     209  47     7  Success           14129          0.100    22.242     36.371       36.371
+     210  48     8  Success            8110          0.100    36.868     45.044       45.044
+     211  49     8  Success           16944          0.100    45.822     62.766       62.766
+     212  50     8  Success           12707          0.100    22.896     35.603       35.603
+     213  51     8  Success           12131          0.100    55.072     67.224       67.224
+     214  52     8  Success           21781          0.100    35.012     56.793       56.793
+     215  53     8  Success           22652          0.100    15.658     38.310       38.310
+     216   0     0  Success           19658          0.100    74.239     93.897       93.897
+     217   1     0  Success           23681          0.100    68.066     91.747       91.747
+     218   2     0  Success           23563          0.100    30.930     54.493       54.493
+     219   3     0  Success           10009          0.100    79.245     89.354       89.354
+     220   4     0  Success           17999          0.100    51.462     69.570       69.570
+     221   5     0  Success            9147          0.100    34.557     43.704       43.704
+     222   6     1  Success           10768          0.100    69.240     80.008       80.008
+     223   7     1  Success            9040          0.100    50.605     59.645       59.645
+     224   8     1  Success           13193          0.100    21.189     34.447       34.447
+     225   9     1  Success           19563          0.100    69.130     88.693       88.693
+     226  10     1  Success           16543          0.100    78.166     94.709       94.709
+     227  11     1  Success           12062          0.100    33.313     45.375       45.375
+     228  12     2  Success            9051          0.100    60.191     69.350       69.350
+     229  13     2  Success            8588          0.100    60.794     69.460       69.460
+     230  14     2  Success            9067          0.100    37.771     46.838       46.838
+     231  15     2  Success           23582          0.100    60.684     84.266       84.266
+     232  16     2  Success           18833          0.100    62.135     80.968       80.968
+     233  17     2  Success           17964          0.100    25.746     43.814       43.814
+     234  18     3  Success           20058          0.100    67.004     87.062       87.062
+     235  19     3  Success           10649          0.100    56.453     67.114       67.114
+     236  20     3  Success           19218          0.100    24.966     44.184       44.184
+     237  21     3  Success           12751          0.100    60.081     72.832       72.832
+     238  22     3  Success           19011          0.100    68.661     87.672       87.672
+     239  23     3  Success           16406          0.100    31.379     47.853       47.853
+     240  24     4  Success           14702          0.100    78.492     93.194       93.194
+     241  25     4  Success           23252          0.100    62.245     85.583       85.583
+     242  26     4  Success           11150          0.100    18.494     29.644       29.644
+     243  27     4  Success           20784          0.100    57.013     77.797       77.797
+     244  28     4  Success           17523          0.100    71.721     89.244       89.244
+     245  29     4  Success           21417          0.100    26.967     48.384       48.384
+     246  30     5  Success            9592          0.100    64.693     74.349       74.349
+     247  31     5  Success           21166          0.100    58.904     80.118       80.118
+     248  32     5  Success           22836          0.100    30.591     53.427       53.427
+     249  33     5  Success           11772          0.100    74.349     86.121       86.121
+     250  34     5  Success           16167          0.100    64.434     80.601       80.601
+     251  35     5  Success           23031          0.100    27.787     50.825       50.825
+     252  36     6  Success           12027          0.100    69.881     81.908       81.908
+     253  37     6  Success           20367          0.100    71.611     91.978       91.978
+     254  38     6  Success           20242          0.100    27.337     47.579       47.579
+     255  39     6  Success           13009          0.100    51.858     64.969       64.969
+     256  40     6  Success            9711          0.100    74.852     84.563       84.563
+     257  41     6  Success           11409          0.100    22.022     33.431       33.431
+     258  42     7  Success           19509          0.100    50.715     70.224       70.224
+     259  43     7  Success           20394          0.100    55.493     75.887       75.887
+     260  44     7  Success           22047          0.100    31.132     53.179       53.179
+     261  45     7  Success           12444          0.100    65.482     77.926       77.926
+     262  46     7  Success           23795          0.100    63.926     87.782       87.782
+     263  47     7  Success           10513          0.100    34.337     44.934       44.934
+     264  48     8  Success           22467          0.100    45.044     67.511       67.511
+     265  49     8  Success           13910          0.100    62.766     76.676       76.676
+     266  50     8  Success           21713          0.100    23.019     44.824       44.824
+     267  51     8  Success           10087          0.100    67.224     77.311       77.311
+     268  52     8  Success           12141          0.100    56.793     68.934       68.934
+     269  53     8  Success           22842          0.100    25.620     48.494       48.494
+     270   0     0  Success           17815          0.100    93.897    111.712      111.712
+     271   1     0  Success           17660          0.100    91.747    109.407      109.407
+     272   2     0  Success           15861          0.100    42.088     57.949       57.949
+     273   3     0  Success           17059          0.100    89.354    106.418      106.418
+     274   4     0  Success           21586          0.100    69.570     91.156       91.156
+     275   5     0  Success           11606          0.100    40.855     52.507       52.507
+     276   6     1  Success           23403          0.100    80.008    103.411      103.411
+     277   7     1  Success           17351          0.100    59.645     76.996       76.996
+     278   8     1  Success           11413          0.100    23.864     35.277       35.277
+     279   9     1  Success            8097          0.100    88.693     96.790       96.790
+     280  10     1  Success            9892          0.100    94.709    104.601      104.601
+     281  11     1  Success           13694          0.100    40.191     53.985       53.985
+     282  12     2  Success            8099          0.100    69.350     77.449       77.449
+     283  13     2  Success           11913          0.100    69.460     81.373       81.373
+     284  14     2  Success           13964          0.100    46.500     60.464       60.464
+     285  15     2  Success           10034          0.100    84.266     94.300       94.300
+     286  16     2  Success            9417          0.100    80.968     90.385       90.385
+     287  17     2  Success           18276          0.100    42.198     60.574       60.574
+     288  18     3  Success           11447          0.100    87.062     98.509       98.509
+     289  19     3  Success           22182          0.100    67.114     89.354       89.354
+     290  20     3  Success           11240          0.100    28.686     39.926       39.926
+     291  21     3  Success           16555          0.100    72.832     89.464       89.464
+     292  22     3  Success           14992          0.100    87.672    102.664      102.664
+     293  23     3  Success           23786          0.100    33.795     57.581       57.581
+     294  24     4  Success           18394          0.100    93.194    111.588      111.588
+     295  25     4  Success           23530          0.100    85.583    109.113      109.113
+     296  26     4  Success           14245          0.100    29.644     43.924       43.924
+     297  27     4  Success            8916          0.100    77.797     86.713       86.713
+     298  28     4  Success           16954          0.100    89.244    106.198      106.198
+     299  29     4  Success            8356          0.100    42.996     51.352       51.352
+     300  30     5  Success           13476          0.100    74.349     87.892       87.892
+     301  31     5  Success           21631          0.100    80.118    101.749      101.749
+     302  32     5  Success           13295          0.100    42.740     56.137       56.137
+     303  33     5  Success           18998          0.100    86.121    105.119      105.119
+     304  34     5  Success           17508          0.100    80.601     98.109       98.109
+     305  35     5  Success           12238          0.100    33.685     45.932       45.932
+     306  36     6  Success           14929          0.100    81.908     96.900       96.900
+     307  37     6  Success           11814          0.100    91.978    103.792      103.792
+     308  38     6  Success           17366          0.100    47.186     64.552       64.552
+     309  39     6  Success            9406          0.100    64.969     74.459       74.459
+     310  40     6  Success           23061          0.100    84.563    107.624      107.624
+     311  41     6  Success           15674          0.100    29.476     45.154       45.154
+     312  42     7  Success            8584          0.100    70.224     78.808       78.808
+     313  43     7  Success           21913          0.100    75.887     97.800       97.800
+     314  44     7  Success           13397          0.100    42.630     56.027       56.027
+     315  45     7  Success           10102          0.100    77.926     88.028       88.028
+     316  46     7  Success           15495          0.100    87.782    103.277      103.277
+     317  47     7  Success           21659          0.100    36.371     58.059       58.059
+     318  48     8  Success           21402          0.100    67.511     88.913       88.913
+     319  49     8  Success           14859          0.100    76.676     91.535       91.535
+     320  50     8  Success            9271          0.100    35.603     44.934       44.934
+     321  51     8  Success           10025          0.100    77.311     87.336       87.336
+     322  52     8  Success           16539          0.100    68.934     85.473       85.473
+     323  53     8  Success           21579          0.100    38.310     59.889       59.889
+     324   0     0  Success            8566          0.100   111.712    120.278      120.278
+     325   1     0  Success           16848          0.100   109.407    126.255      126.255
+     326   2     0  Success           10366          0.100    54.493     64.859       64.859
+     327   3     0  Success           15006          0.100   106.418    121.424      121.424
+     328   4     0  Success           21379          0.100    91.156    112.535      112.535
+     329   5     0  Success           19279          0.100    43.704     62.983       62.983
+     330   6     1  Success           22067          0.100   103.411    125.478      125.478
+     331   7     1  Success           23166          0.100    76.996    100.162      100.162
+     332   8     1  Success           19318          0.100    34.447     53.765       53.765
+     333   9     1  Success           13870          0.100    96.790    110.660      110.660
+     334  10     1  Success           10510          0.100   104.601    115.111      115.111
+     335  11     1  Success            9940          0.100    45.375     55.315       55.315
+     336  12     2  Success           13898          0.100    77.449     91.347       91.347
+     337  13     2  Success           23257          0.100    81.373    104.711      104.711
+     338  14     2  Success           16261          0.100    46.838     63.099       63.099
+     339  15     2  Success           18124          0.100    94.300    112.424      112.424
+     340  16     2  Success           23781          0.100    90.385    114.166      114.166
+     341  17     2  Success           14560          0.100    43.814     58.374       58.374
+     342  18     3  Success           15313          0.100    98.509    113.822      113.822
+     343  19     3  Success           18700          0.100    89.354    108.054      108.054
+     344  20     3  Success           18213          0.100    39.926     58.169       58.169
+     345  21     3  Success           12963          0.100    89.464    102.427      102.427
+     346  22     3  Success            9467          0.100   102.664    112.131      112.131
+     347  23     3  Success           16466          0.100    47.853     64.319       64.319
+     348  24     4  Success           18582          0.100   111.588    130.170      130.170
+     349  25     4  Success           17240          0.100   109.113    126.365      126.365
+     350  26     4  Success           18390          0.100    33.932     52.397       52.397
+     351  27     4  Success           17948          0.100    86.713    104.711      104.711
+     352  28     4  Success           11226          0.100   106.198    117.463      117.463
+     353  29     4  Success           12633          0.100    48.384     61.017       61.017
+     354  30     5  Success           18346          0.100    87.892    106.308      106.308
+     355  31     5  Success           11363          0.100   101.749    113.112      113.112
+     356  32     5  Success            8434          0.100    53.427     61.861       61.861
+     357  33     5  Success           12672          0.100   105.119    117.791      117.791
+     358  34     5  Success           19244          0.100    98.109    117.353      117.353
+     359  35     5  Success            8849          0.100    45.932     54.781       54.781
+     360  36     6  Success           15004          0.100    96.900    111.904      111.904
+     361  37     6  Success           19697          0.100   103.792    123.489      123.489
+     362  38     6  Success           17987          0.100    47.579     65.592       65.592
+     363  39     6  Success           21731          0.100    74.459     96.190       96.190
+     364  40     6  Success           14629          0.100   107.624    122.253      122.253
+     365  41     6  Success           20354          0.100    33.431     53.875       53.875
+     366  42     7  Success           15920          0.100    78.808     94.819       94.819
+     367  43     7  Success           16047          0.100    97.800    113.932      113.932
+     368  44     7  Success           16378          0.100    53.179     69.570       69.570
+     369  45     7  Success            8919          0.100    88.028     97.010       97.010
+     370  46     7  Success           10357          0.100   103.277    113.674      113.674
+     371  47     7  Success           13164          0.100    44.934     58.169       58.169
+     372  48     8  Success            9394          0.100    88.913     98.307       98.307
+     373  49     8  Success           22029          0.100    91.535    113.564      113.564
+     374  50     8  Success           11770          0.100    44.824     56.594       56.594
+     375  51     8  Success           22369          0.100    87.336    109.705      109.705
+     376  52     8  Success           20291          0.100    85.473    105.764      105.764
+     377  53     8  Success           12336          0.100    48.494     60.904       60.904
+
+VMs placed: 54/54 | Cloudlets successful: 378/378
+active_hosts = 9.000000
+host_cpu_mean_pct = 32.216599
+host_cpu_sd_pct = 32.247405
+host_ram_mean_pct = 43.750000
+host_ram_sd_pct = 43.750000
+makespan_s = 130.170000
+mean_response_s = 54.797817
+energy_wh = 39.554289

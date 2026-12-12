@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.cloudbus.cloudsim</groupId>
+    <artifactId>cloudsim</artifactId>
+    <version>3.0.3</version>
+    <name>CloudSim Classic</name>
+    <url>https://github.com/Cloudslab/cloudsim/releases/tag/cloudsim-3.0.3</url>
+    <dependencies>
+        <dependency>
+            <groupId>org.apache.commons</groupId>
+            <artifactId>commons-math3</artifactId>
+            <version>3.0</version>
+        </dependency>
+    </dependencies>
+</project>
